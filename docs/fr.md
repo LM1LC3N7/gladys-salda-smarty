@@ -145,3 +145,5 @@ ventilation.
 Rien ne sort de votre réseau. L’intégration ne garde dans son volume `/data`
 que l’heure de sa dernière lecture, les versions de la centrale et, pendant
 deux minutes au plus, la surveillance d’un arrêt du boost.
+
+Salda et son logo sont des marques de UAB « SALDA ». Cette intégration est non officielle, sans lien avec UAB « SALDA » ni approuvée par UAB « SALDA ».

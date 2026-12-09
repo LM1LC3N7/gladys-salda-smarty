@@ -132,3 +132,5 @@ everything off" never reaches the ventilation.
 Nothing leaves your network. The integration only keeps in its `/data`
 volume the time of its last read, the versions of the unit and, for two
 minutes at most, the watch of a boost stop.
+
+Salda and its logo are trademarks of UAB "SALDA". This integration is unofficial and is not affiliated with, endorsed or sponsored by UAB "SALDA".

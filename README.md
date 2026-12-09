@@ -85,3 +85,5 @@ status and the decisions.
 Register map ported from [pysmarty2](https://github.com/martinssipenko/pysmarty2)
 (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This integration
 is licensed under the Apache License 2.0 ([LICENSE](LICENSE)).
+
+Salda and its logo are trademarks of UAB "SALDA". This integration is unofficial and is not affiliated with, endorsed or sponsored by UAB "SALDA".

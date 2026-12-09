@@ -137,3 +137,4 @@ up to date at the end of every milestone.
   mode, state) are stable English keys on read-only `text/text` features.
 - **Not done**: Bluetooth (none), scenes, widgets, filter and alarm resets,
   discrete inputs, ventilation stop.
+- Logo (2026-12-09): official, header of salda.lt (images/logo.png, CSS of the .logo link); salda.lt/duomenu-apsauga has only a privacy policy, no brand rules; owner UAB "SALDA" read there and in the footer.
